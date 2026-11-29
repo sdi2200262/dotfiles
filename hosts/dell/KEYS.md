@@ -23,7 +23,8 @@ Super+Escape             Lock
 Super+Shift+R            Reload Sway
 Super+Shift+E            Log out
 Print                    Screenshot area
-Brightness keys          Adjust brightness
+Super+F11 / Super+F12    Dim / brighten screen
+Super+N                  Toggle warm tint
 Volume keys              Adjust volume
 Mute key                 Toggle audio mute
 Ctrl+Alt+F2              Rescue console
